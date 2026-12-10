@@ -1,0 +1,8 @@
+{
+  "name": "Bertsi Boots — The Precision Fit",
+  "description": "Handcrafted Italian full-grain leather boots engineered on proprietary BertsiFit anatomical lasts for personalized comfort and direct-to-consumer artisan value.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
